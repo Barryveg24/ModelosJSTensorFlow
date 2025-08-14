@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detector de Toxicidad</title>
+<link rel="stylesheet" href="./estilos2.css">
+</head>
+<body>
+
+<h2>Detector de textos ofensivos</h2>
+<textarea id="textoEntrada" rows="5"></textarea>
+<button id="btnAnalizar">Analizar</button>
+<div id="resultado"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/toxicity"></script>
+
+<script src="./FiltracionTextos.js"></script>
+</body>
+</html>

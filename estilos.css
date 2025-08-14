@@ -1,0 +1,52 @@
+ body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: #fff;
+  }
+
+  .contenedor-menu {
+    display: flex;
+    width: 400%; /* 4 secciones */
+    height: 100vh;
+    transition: transform 0.7s ease-in-out;
+  }
+
+  .elemento-menu {
+    width: 100vw;
+    height: 100vh;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+    font-weight: bold;
+    color: #fff;
+  }
+
+  .fauna { background: #ffd54f; }
+  .flora { background: #81c784; }
+  .leyendas { background: #4fc3f7; }
+  .parques { background: #ba68c8; }
+
+  #estado, #resultado {
+    position: fixed;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 1.5rem;
+  }
+
+  #btnIniciar {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    padding: 15px 25px;
+    font-size: 18px;
+    background: #333;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
